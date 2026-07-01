@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0044/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 入布薩堂說偈文等
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2852.xml
+    old_id: T85n2852
+hash: sha256:c0f0beb3dc4a8448b78374fe47fb4718d9c55eb4f12591fca777ae3fddf92ef9

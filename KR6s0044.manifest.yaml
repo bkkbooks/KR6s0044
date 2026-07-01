@@ -1,0 +1,119 @@
+canonical_identifier: bkk:krp/KR6s0044/v1
+canonical_location: https://kanripo.org/bkk/KR6s0044/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 入布薩堂說偈文等
+  identifiers:
+    alt_id:
+    - T85n2852
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2852.xml
+    old_id: T85n2852
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0044_000.yaml, hash: 'sha256:c0f0beb3dc4a8448b78374fe47fb4718d9c55eb4f12591fca777ae3fddf92ef9'}
+  - {seq: 1, filename: KR6s0044_001.yaml, hash: 'sha256:58158dd00f7e609c30f9d32cf9b4d7ff92ed551572e9bee42953fb659629a626'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6s0044_001.markers.yaml, hash: 'sha256:016a5f41be2391a4357f9470b771d5aa9a1901eca89189ede5a308ad6c64bc9f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 271
+  label: 入布薩堂說偈文等
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-1
+    span:
+    - body
+    - 28
+    - 28
+  label: 受水偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-2
+    span:
+    - body
+    - 60
+    - 60
+  label: 浴籌說偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-3
+    span:
+    - body
+    - 84
+    - 84
+  label: 受香湯說偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-4
+    span:
+    - body
+    - 118
+    - 118
+  label: 唱行香說偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-5
+    span:
+    - body
+    - 152
+    - 152
+  label: 受籌說偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-6
+    span:
+    - body
+    - 180
+    - 180
+  label: 還籌偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-7
+    span:
+    - body
+    - 212
+    - 212
+  label: 清淨妙偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0044_T_001-mulu-8
+    span:
+    - body
+    - 237
+    - 237
+  label: 布薩竟說偈文
+  type: mulu
+  level: 1
+hash: sha256:bec0b4e4f88e26ba03b9b0e25c28af7eecd2495a70ebb33d994fe3d7514039be
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T

@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR6s0044/T/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR6s0044_T_001-1301a05, ed: T, 'n': 1301a05}
+  - {type: line-break, offset: 0, content: '', id: KR6s0044_T_001-1301a06, ed: T, 'n': 1301a06}
+  - {type: xml-element, offset: 0, content: '', id: lgT85p1301a0601, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a0601}}
+  - {type: punctuation, offset: 7, content: 。, id: KR6s0044_T_001-bkkpn1}
+  - {type: line-break, offset: 14, content: '', id: KR6s0044_T_001-1301a07, ed: T, 'n': 1301a07}
+  - {type: punctuation, offset: 21, content: 。, id: KR6s0044_T_001-bkkpn2}
+  - {type: xml-element, offset: 28, content: '', id: lgT85p1301a0601_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a0601}}
+  - {type: line-break, offset: 28, content: '', id: KR6s0044_T_001-1301a08, ed: T, 'n': 1301a08}
+  - {type: line-break, offset: 32, content: '', id: KR6s0044_T_001-1301a09, ed: T, 'n': 1301a09}
+  - {type: xml-element, offset: 32, content: '', id: lgT85p1301a0901, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a0901}}
+  - {type: punctuation, offset: 39, content: 。, id: KR6s0044_T_001-bkkpn3}
+  - {type: line-break, offset: 46, content: '', id: KR6s0044_T_001-1301a10, ed: T, 'n': 1301a10}
+  - {type: punctuation, offset: 53, content: 。, id: KR6s0044_T_001-bkkpn4}
+  - {type: xml-element, offset: 60, content: '', id: lgT85p1301a0901_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a0901}}
+  - {type: line-break, offset: 60, content: '', id: KR6s0044_T_001-1301a11, ed: T, 'n': 1301a11}
+  - {type: line-break, offset: 65, content: '', id: KR6s0044_T_001-1301a12, ed: T, 'n': 1301a12}
+  - {type: xml-element, offset: 65, content: '', id: lgT85p1301a1201, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a1201}}
+  - {type: punctuation, offset: 70, content: 。, id: KR6s0044_T_001-bkkpn5}
+  - {type: line-break, offset: 75, content: '', id: KR6s0044_T_001-1301a13, ed: T, 'n': 1301a13}
+  - {type: punctuation, offset: 79, content: 。, id: KR6s0044_T_001-bkkpn6}
+  - {type: xml-element, offset: 84, content: '', id: lgT85p1301a1201_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a1201}}
+  - {type: line-break, offset: 84, content: '', id: KR6s0044_T_001-1301a14, ed: T, 'n': 1301a14}
+  - {type: line-break, offset: 90, content: '', id: KR6s0044_T_001-1301a15, ed: T, 'n': 1301a15}
+  - {type: xml-element, offset: 90, content: '', id: lgT85p1301a1501, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a1501}}
+  - {type: punctuation, offset: 97, content: 。, id: KR6s0044_T_001-bkkpn7}
+  - {type: line-break, offset: 104, content: '', id: KR6s0044_T_001-1301a16, ed: T, 'n': 1301a16}
+  - {type: punctuation, offset: 111, content: 。, id: KR6s0044_T_001-bkkpn8}
+  - {type: xml-element, offset: 118, content: '', id: lgT85p1301a1501_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a1501}}
+  - {type: line-break, offset: 118, content: '', id: KR6s0044_T_001-1301a17, ed: T, 'n': 1301a17}
+  - {type: line-break, offset: 124, content: '', id: KR6s0044_T_001-1301a18, ed: T, 'n': 1301a18}
+  - {type: xml-element, offset: 124, content: '', id: lgT85p1301a1801, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a1801}}
+  - {type: punctuation, offset: 131, content: 。, id: KR6s0044_T_001-bkkpn9}
+  - {type: line-break, offset: 138, content: '', id: KR6s0044_T_001-1301a19, ed: T, 'n': 1301a19}
+  - {type: punctuation, offset: 145, content: 。, id: KR6s0044_T_001-bkkpn10}
+  - {type: xml-element, offset: 152, content: '', id: lgT85p1301a1801_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a1801}}
+  - {type: line-break, offset: 152, content: '', id: KR6s0044_T_001-1301a20, ed: T, 'n': 1301a20}
+  - {type: line-break, offset: 157, content: '', id: KR6s0044_T_001-1301a21, ed: T, 'n': 1301a21}
+  - {type: xml-element, offset: 157, content: '', id: lgT85p1301a2101, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a2101}}
+  - {type: punctuation, offset: 164, content: 。, id: KR6s0044_T_001-bkkpn11}
+  - {type: punctuation, offset: 165, content: □, id: KR6s0044_T_001-bkkpn12}
+  - {type: punctuation, offset: 165, content: □, id: KR6s0044_T_001-bkkpn13}
+  - {type: punctuation, offset: 165, content: □, id: KR6s0044_T_001-bkkpn14}
+  - {type: punctuation, offset: 165, content: □, id: KR6s0044_T_001-bkkpn15}
+  - {type: punctuation, offset: 165, content: □, id: KR6s0044_T_001-bkkpn16}
+  - {type: line-break, offset: 166, content: '', id: KR6s0044_T_001-1301a22, ed: T, 'n': 1301a22}
+  - {type: punctuation, offset: 173, content: 。, id: KR6s0044_T_001-bkkpn17}
+  - {type: xml-element, offset: 180, content: '', id: lgT85p1301a2101_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a2101}}
+  - {type: line-break, offset: 180, content: '', id: KR6s0044_T_001-1301a23, ed: T, 'n': 1301a23}
+  - {type: line-break, offset: 184, content: '', id: KR6s0044_T_001-1301a24, ed: T, 'n': 1301a24}
+  - {type: xml-element, offset: 184, content: '', id: lgT85p1301a2401, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a2401}}
+  - {type: punctuation, offset: 191, content: 。, id: KR6s0044_T_001-bkkpn18}
+  - {type: line-break, offset: 198, content: '', id: KR6s0044_T_001-1301a25, ed: T, 'n': 1301a25}
+  - {type: punctuation, offset: 205, content: 。, id: KR6s0044_T_001-bkkpn19}
+  - {type: xml-element, offset: 212, content: '', id: lgT85p1301a2401_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a2401}}
+  - {type: line-break, offset: 212, content: '', id: KR6s0044_T_001-1301a26, ed: T, 'n': 1301a26}
+  - {type: line-break, offset: 217, content: '', id: KR6s0044_T_001-1301a27, ed: T, 'n': 1301a27}
+  - {type: xml-element, offset: 217, content: '', id: lgT85p1301a2701, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301a2701}}
+  - {type: punctuation, offset: 222, content: 。, id: KR6s0044_T_001-bkkpn20}
+  - {type: line-break, offset: 227, content: '', id: KR6s0044_T_001-1301a28, ed: T, 'n': 1301a28}
+  - {type: punctuation, offset: 232, content: 。, id: KR6s0044_T_001-bkkpn21}
+  - {type: xml-element, offset: 237, content: '', id: lgT85p1301a2701_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301a2701}}
+  - {type: line-break, offset: 237, content: '', id: KR6s0044_T_001-1301a29, ed: T, 'n': 1301a29}
+  - {type: page-break, offset: 243, content: '', id: KR6s0044_T_001-1301b, 'n': 1301b, ed: T, source_xml_id: T85.2852.1301b}
+  - {type: line-break, offset: 243, content: '', id: KR6s0044_T_001-1301b01, ed: T, 'n': 1301b01}
+  - {type: xml-element, offset: 243, content: '', id: lgT85p1301b0101, name: lg, role: open, attrs: {type: regular, 'xml:id': lgT85p1301b0101}}
+  - {type: punctuation, offset: 250, content: 。, id: KR6s0044_T_001-bkkpn22}
+  - {type: line-break, offset: 257, content: '', id: KR6s0044_T_001-1301b02, ed: T, 'n': 1301b02}
+  - {type: punctuation, offset: 264, content: 。, id: KR6s0044_T_001-bkkpn23}
+  - {type: xml-element, offset: 271, content: '', id: lgT85p1301b0101_end, name: lg, role: close, attrs: {type: regular, 'xml:id': lgT85p1301b0101}}
+  back: []
+hash: sha256:febda671fcc431030980d0b5b858981d7a2dfa0bf0a6004164f34d94786c15b5
