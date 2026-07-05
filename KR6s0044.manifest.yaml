@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0044_000.yaml, hash: 'sha256:c0f0beb3dc4a8448b78374fe47fb4718d9c55eb4f12591fca777ae3fddf92ef9'}
-  - {seq: 1, filename: KR6s0044_001.yaml, hash: 'sha256:58158dd00f7e609c30f9d32cf9b4d7ff92ed551572e9bee42953fb659629a626'}
+  - {seq: 1, filename: KR6s0044_001.yaml, hash: 'sha256:4472309105aa4bbc25a15a25d0edc158d6c9849f54d844f410e9906b9698a78b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0044_001.markers.yaml, hash: 'sha256:016a5f41be2391a4357f9470b771d5aa9a1901eca89189ede5a308ad6c64bc9f'}
+  - {seq: 0, role: markers, filename: assets/KR6s0044_000.markers.yaml, hash: 'sha256:9a7606e1b7f0ac59d0ba5ae7e56415f45ad2786315091c005bc9f69848ec462c'}
+  - {seq: 1, role: markers, filename: assets/KR6s0044_001.markers.yaml, hash: 'sha256:5648025b7da2929dec123bd4fd6027ed264f710cac60c4b98becab8e59dd6fcb'}
 table_of_contents:
 - ref:
     seq: 1
@@ -111,9 +112,6 @@ table_of_contents:
   label: 布薩竟說偈文
   type: mulu
   level: 1
-hash: sha256:bec0b4e4f88e26ba03b9b0e25c28af7eecd2495a70ebb33d994fe3d7514039be
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ae27d4007732a88881e30b8fedb235a31e4bf277fada1ec980f3e011496ae4ff
 editions:
 - short: T
