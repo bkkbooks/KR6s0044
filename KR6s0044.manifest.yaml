@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0044/v1
 canonical_location: https://kanripo.org/bkk/KR6s0044/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 入布薩堂說偈文等
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0044_000.yaml, hash: 'sha256:c0f0beb3dc4a8448b78374fe47fb4718d9c55eb4f12591fca777ae3fddf92ef9'}
-  - {seq: 1, filename: KR6s0044_001.yaml, hash: 'sha256:4472309105aa4bbc25a15a25d0edc158d6c9849f54d844f410e9906b9698a78b'}
+  - {seq: 1, filename: KR6s0044_001.yaml, hash: 'sha256:dfc8a8e9c98ba334508df9c467f13f0991fb83c17a6fba92c5b340a0ab502cde'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0044_000.markers.yaml, hash: 'sha256:9a7606e1b7f0ac59d0ba5ae7e56415f45ad2786315091c005bc9f69848ec462c'}
-  - {seq: 1, role: markers, filename: assets/KR6s0044_001.markers.yaml, hash: 'sha256:5648025b7da2929dec123bd4fd6027ed264f710cac60c4b98becab8e59dd6fcb'}
+  - {seq: 1, role: markers, filename: assets/KR6s0044_001.markers.yaml, hash: 'sha256:6803879979017c910ee527f3517ca870bbb1c4ab98723bd5b63443f281cfa127'}
 table_of_contents:
 - ref:
     seq: 1
@@ -112,6 +112,9 @@ table_of_contents:
   label: 布薩竟說偈文
   type: mulu
   level: 1
-hash: sha256:ae27d4007732a88881e30b8fedb235a31e4bf277fada1ec980f3e011496ae4ff
+hash: sha256:0211a75854167441305a97a7f74779e44501832fa18c51e30ce95eb1b8365390
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
